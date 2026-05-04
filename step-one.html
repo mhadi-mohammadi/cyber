@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title></title>
+    <title>Document</title>
     <link rel="stylesheet" href="./src/output.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
@@ -12,38 +12,39 @@
 <body>
     <nav class="w-full h-20 sticky top-0 z-50 bg-white shadow-sm flex justify-center">
         <div class="w-[84%] lg:w-[85%] flex justify-between items-center">
-    
+
             <img class="w-16 h-5" src="./images/Logo Vector.png" alt="">
-    
+
             <div class="hidden lg:flex relative">
-                <input class="w-93 h-14 bg-[#F5F5F5] rounded-lg pl-10 pr-4 outline-none" type="search" placeholder="Search">
+                <input class="w-93 h-14 bg-[#F5F5F5] rounded-lg pl-10 pr-4 outline-none" type="search"
+                    placeholder="Search">
                 <i class="fa-solid fa-magnifying-glass absolute left-3 top-5 text-[#989898]"></i>
             </div>
-    
+
             <ul class="hidden lg:flex gap-7 text-[#989898] font-medium">
                 <a class="text-black" href="index.html">Home</a>
-                <a href="Products Page.html">About</a>
-                <a href="Product Details Page.html">Contact</a>
-                <a href="Shopping Cart.html">Blog</a>
+                <a href="products.html">About</a>
+                <a href="product-details.html">Contact</a>
+                <a href="shopping-cart.html">Blog</a>
             </ul>
-    
+
             <div class="hidden lg:flex gap-4 text-xl">
                 <i class="fa-regular fa-heart"></i>
-                <a href="step 3.html">
+                <a href="step-three.html">
                     <i class="fa-solid fa-cart-shopping"></i>
                 </a>
                 <i class="fa-regular fa-user"></i>
             </div>
-    
+
             <span id="Stor" class="lg:hidden text-2xl cursor-pointer">
                 <i class="fa-solid fa-bars"></i>
             </span>
-    
+
         </div>
-    
+
         <div id="E-stor" class="hidden absolute top-full left-0 w-full bg-white p-4 lg:hidden shadow-md">
             <input class="w-full h-12 bg-[#F5F5F5] rounded-lg px-4 mb-4" type="search" placeholder="Search">
-    
+
             <ul class="flex flex-col gap-3 text-[#989898]">
                 <a class="text-black" href="">Home</a>
                 <a href="">About</a>
@@ -90,90 +91,76 @@
                         <input type="radio" name="address" checked class="mt-1 w-5 h-5 accent-black" />
 
                         <div>
-                            <div class="flex items-center gap-3 ">
-                                <h3 class="text-[16px]  font-medium">Free </h3>
+                            <div class="flex items-center gap-3 mb-3">
+                                <h3 class="text-xl font-medium">2118 Thornridge</h3>
 
-                                <span class=" text-xs md:text-[16px] font-normal ">
-                                    Regulary shipment
+                                <span
+                                    class="hidden md:flex bg-black text-white text-xs px-2 py-1 rounded font-semibold tracking-wide">
+                                    HOME
                                 </span>
                             </div>
 
+                            <p class="text-gray-700 mb-2">
+                                2118 Thornridge Cir. Syracuse, Connecticut 35624
+                            </p>
 
+                            <p class="text-gray-700">(209) 555-0104</p>
                         </div>
                     </div>
 
                     <!-- Actions -->
-                    <div class="flex items-center gap-5 md:pt-1">
-                        <p class="text-[16px] font-medium text-[#17183B]">17 Oct, 2023</p>
-
+                    <div class="flex items-center gap-5 pt-1">
+                        <i class="fa-solid fa-pen"></i>
+                        <i class="fa-solid fa-xmark"></i>
                     </div>
                 </label>
-                <label class="flex items-start justify-between bg-[#F6F6F6] text-black rounded-md p-6 cursor-pointer ">
+
+                <!-- Address Card -->
+                <label class="flex items-start justify-between bg-zinc-100 text-black rounded-md p-6 ">
                     <div class="flex gap-4">
                         <input type="radio" name="address" class="mt-1 w-5 h-5 accent-black" />
 
                         <div>
-                            <div class="flex items-center gap-3 ">
-                                <h3 class="text-[16px]  text-[#A2A3B1] font-medium">$8.50 </h3>
+                            <div class="flex items-center gap-3 mb-3">
+                                <h3 class="text-xl font-medium">Headoffice</h3>
 
-                                <span class="hidden md:flex text-[#A2A3B1] text-xs md:text-[16px] font-normal ">
-                                    Get your delivery as soon as possible
+                                <span class="bg-black text-white text-xs px-2 py-1 rounded font-semibold tracking-wide">
+                                    OFFICE
                                 </span>
                             </div>
 
+                            <p class="text-gray-700 mb-2">
+                                2715 Ash Dr. San Jose, South Dakota 83475
+                            </p>
 
+                            <p class="text-gray-700">(704) 555-0127</p>
                         </div>
                     </div>
 
                     <!-- Actions -->
-                    <div class="flex items-center gap-5 md:pt-1">
-                        <p class="text-[16px] font-medium text-[#A2A3B1]">1 Oct, 2023</p>
-
-                    </div>
-                </label><label
-                    class="flex items-start justify-between bg-[#F6F6F6] text-black rounded-md p-6 cursor-pointer ">
-                    <div class="flex gap-4">
-                        <input type="radio" name="address" class="mt-1 w-5 h-5 accent-black" />
-
-                        <div>
-                            <div class="flex items-center gap-3 ">
-                                <h3 class="text-[16px]  font-medium text-[#A2A3B1]">Schedule</h3>
-
-                                <span class="hidden md:flex text-xs md:text-[16px] font-normal text-[#A2A3B1] ">
-                                    Pick a date when you want to get your delivery
-                                </span>
-                            </div>
-
-
-                        </div>
-                    </div>
-
-                    <!-- Actions -->
-                    <div class="flex items-center gap-5 md:pt-1">
-                        <p class="text-[16px] font-medium text-[#A2A3B1]">17 Oct, 2023</p>
-
+                    <div class="flex items-center gap-5 pt-1">
+                        <i class="fa-solid fa-pen"></i>
+                        <i class="fa-solid fa-xmark"></i>
                     </div>
                 </label>
-
-
             </div>
 
             <!-- Divider -->
             <div class="border-t border-dashed border-gray-700 mt-14"></div>
 
             <!-- Next Button -->
-        <div class="flex flex-col sm:flex-row justify-end mt-16 gap-4">
-            <a href="Step 1.html">
-                <button class="w-full sm:w-52 h-14 bg-white border rounded-md">
-                    Back
-                </button>
-            </a>
-            <a href="step 3.html">
-                <button class="w-full sm:w-52 h-14 bg-black text-white rounded-md">
-                    Next
-                </button>
-            </a>
-        </div>
+            <div class="flex flex-col sm:flex-row justify-end mt-16 gap-4">
+                <a href="shopping-cart.html">
+                    <button class="w-full sm:w-52 h-14 bg-white border rounded-md">
+                        Back
+                    </button>
+                </a>
+                <a href="step-two.html">
+                    <button class="w-full sm:w-52 h-14 bg-black text-white rounded-md">
+                        Next
+                    </button>
+                </a>
+            </div>
         </div>
 
 
