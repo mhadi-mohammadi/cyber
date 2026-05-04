@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./src/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- nav section -->
+    <nav class="w-full h-20 sticky top-0 z-50 bg-white shadow-sm flex justify-center">
+        <div class="w-[84%] lg:w-[85%] flex justify-between items-center">
+    
+            <img class="w-16 h-5" src="./images/Logo Vector.png" alt="">
+    
+            <div class="hidden lg:flex relative">
+                <input class="w-93 h-14 bg-[#F5F5F5] rounded-lg pl-10 pr-4 outline-none" type="search" placeholder="Search">
+                <i class="fa-solid fa-magnifying-glass absolute left-3 top-5 text-[#989898]"></i>
+            </div>
+    
+            <ul class="hidden lg:flex gap-7 text-[#989898] font-medium">
+                <a class="text-black" href="index.html">Home</a>
+                <a href="Products Page.html">About</a>
+                <a href="Product Details Page.html">Contact</a>
+                <a href="Shopping Cart.html">Blog</a>
+            </ul>
+    
+            <div class="hidden lg:flex gap-4 text-xl">
+                <i class="fa-regular fa-heart"></i>
+                <a href="step 3.html">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </a>
+                <i class="fa-regular fa-user"></i>
+            </div>
+    
+            <span id="Stor" class="lg:hidden text-2xl cursor-pointer">
+                <i class="fa-solid fa-bars"></i>
+            </span>
+    
+        </div>
+    
+        <div id="E-stor" class="hidden absolute top-full left-0 w-full bg-white p-4 lg:hidden shadow-md">
+            <input class="w-full h-12 bg-[#F5F5F5] rounded-lg px-4 mb-4" type="search" placeholder="Search">
+    
+            <ul class="flex flex-col gap-3 text-[#989898]">
+                <a class="text-black" href="">Home</a>
+                <a href="">About</a>
+                <a href="">Contact</a>
+                <a href="">Blog</a>
+            </ul>
+        </div>
+    </nav>
+    <!-- header section -->
+    <header>
+        <div class="w-full">
+            <!-- contact -->
+            <div class="hidden xl:flex w-full h-26  items-center  border-t  px-28">
+                <ul class="font-medium font-inter text-[18px] space-x-6 text-[#A4A4A4]">
+                    <a href="#">Home</a><i class="fa-solid fa-angle-right "></i>
+                    <a href="#">Catalog</a>
+                    <i class="fa-solid fa-angle-right "></i>
+                    <a href="#"> Smartphones</a>
+                    <i class="fa-solid fa-angle-right "></i>
+                    <a href="#">Apple</a>
+                    <i class="fa-solid fa-angle-right "></i>
+                    <a href="#" class="text-[black]">iPhone 14 Pro Max</a>
+                </ul>
+            </div>
+            <!-- container -->
+            <div class="w-full  flex justify-center items-center">
+
+                <div class=" w-[95%] min-[380px]:w-[85%]    md:block lg:flex gap-12 mb-32">
+                    <!-- img -->
+                    <div class="flex-1 ">
+                        <div
+                            class="flex flex-col md:flex-row md:justify-between lg:max-xl:w-60 lg:max-xl:flex lg:max-xl:flex-col  mt-19.5">
+                            <div
+                                class="order-2 md:order-1  lg:max-xl:order-2 flex md:flex-col space-y-6 justify-between md:justify-center items-center  lg:max-xl:grid   lg:max-xl:grid-cols-3 lg:max-xl:mt-10 lg:max-xl:gap-2   mt-8 md:mt-0">
+                                <img class="w-18.5 h-23 object-cover " src="./images/Iphone 14 pro 1.jpg" alt="">
+                                <img class="w-11.5 lg:max-xl:ml-6 " src="./images/image 61.png" alt="">
+                                <img class="w-11.25 lg:max-xl:ml-4" src="./images/image 62.png" alt="">
+                                <img class="w-8.5 mb-7 md:mb-0 lg:max-xl:hidden" src="./images/image 63.png" alt="">
+                            </div>
+
+                            <div class="order-1 md:order-2  lg:max-xl:order-1">
+                                <img class="w-126  lg:max-xl:w-full" src="./images/Image.png" alt="">
+                            </div>
+
+                        </div>
+                    </div>
+                    <!-- text -->
+                    <div class="w-full flex-1 ">
+                        <div class="space-y-7">
+                            <h1 class="font-bold font-inter text-[38px] md:text-[45px]  leading-10 md:mt-10 xl:mt-0">
+                                Apple iPhone 14 Pro
+                                Max</h1>
+                            <p class="font-medium font-inter text-[32px] leading-12">$1399<s
+                                    class="font-inter font-normal text-2xl text-[#A0A0A0] pl-3">$1499</s></p>
+                        </div>
+                        <div class="flex mt-8">
+                            <span>Select color :</span>
+                            <ul class="flex pl-6 space-x-2">
+                                <li class="w-8 h-8 rounded-full bg-black"></li>
+                                <li class="w-8 h-8 rounded-full bg-[#781DBC]"></li>
+                                <li class="w-8 h-8 rounded-full bg-[#E10000]"></li>
+                                <li class="w-8 h-8 rounded-full bg-[#E1B000]"></li>
+                                <li class="w-8 h-8 rounded-full bg-[#E8E8E8]"></li>
+                            </ul>
+
+                        </div>
+                        <div class="w-full mt-7">
+                            <ul class="flex gap-4">
+                                <li
+                                    class="flex justify-center items-center w-36 h-12 font-medium font-inter text-sm text-[#D5D5D5] rounded-lg border-[#D5D5D5] border">
+                                    128GB</li>
+                                <li
+                                    class="flex justify-center items-center w-36 h-12 font-medium font-inter text-sm text-[#6F6F6F] rounded-lg border-[#D5D5D5] border">
+                                    256GB</li>
+                                <li
+                                    class="flex justify-center items-center w-36 h-12 font-medium font-inter text-sm text-[#6F6F6F] rounded-lg border-[#D5D5D5] border">
+                                    512GB</li>
+                                <li
+                                    class="flex justify-center items-center w-36 h-12 font-medium font-inter text-sm text-[#000000] rounded-lg border-[#000000] border">
+                                    1TB</li>
+                            </ul>
+                        </div>
+                        <div class="w-full mt-6">
+                            <div>
+                                <div class="w-full mt-7">
+                                    <ul class=" grid grid-cols-2 md:grid-cols-3 justify-center gap-5 space-x-5 ">
+
+                                        <li
+                                            class="flex items-center md:pl-7 gap-2 w-32  min-[320px]:w-38 pl-3  min-[340px]:w-41 md:w-49.5 h-16 rounded-md bg-[#F4F4F4]">
+
+                                            <img src="./icon/Screensize.svg" alt="" class="w-7 h-7 shrink-0">
+
+                                            <div class="flex flex-col leading-tight">
+                                                <p class="font-medium text-sm text-[#A7A7A7]">Screen size</p>
+                                                <span
+                                                    class="hidden min-[320px]:flex text-black text-sm font-medium">6.7"</span>
+                                            </div>
+
+                                        </li>
+                                        <li
+                                            class="flex items-center md:pl-7 gap-2 w-32  min-[320px]:w-38 pl-3  min-[340px]:w-41 md:w-49.5 h-16 rounded-md bg-[#F4F4F4]">
+
+                                            <img src="./icon/smartphone-rotate-2-svgrepo-com 2.svg" alt=""
+                                                class="w-7 h-7 shrink-0">
+
+                                            <div class="flex flex-col leading-tight">
+                                                <p class="font-medium text-sm text-[#A7A7A7]">CPU </p>
+                                                <span
+                                                    class="hidden min-[320px]:flex text-black text-sm font-medium">Apple
+                                                    A16 Bionic</span>
+                                            </div>
+
+                                        </li>
+                                        <li
+                                            class="flex items-center md:pl-7 gap-2 w-32  min-[320px]:w-38 pl-3  min-[340px]:w-41 md:w-49.5  h-16 rounded-md bg-[#F4F4F4]">
+
+                                            <img src="./icon/3.svg" alt="" class="w-7 h-7 shrink-0">
+
+                                            <div class="flex flex-col leading-tight">
+                                                <p class="font-medium text-sm text-[#A7A7A7]">Number of Cores </p>
+                                                <span
+                                                    class="hidden min-[320px]:flex text-black text-sm font-medium">6</span>
+                                            </div>
+
+                                        </li>
+                                        <li
+                                            class="flex items-center md:pl-7 gap-2 w-32  min-[320px]:w-38 pl-3  min-[340px]:w-41 md:w-49.5  h-16 rounded-md bg-[#F4F4F4] space-x-2">
+
+                                            <img src="./icon/Vector (1).svg" alt="" class="w-7 h-7 shrink-0">
+
+                                            <div class="flex flex-col leading-tight">
+                                                <p class="font-medium text-sm text-[#A7A7A7]">Main camera </p>
+                                                <span
+                                                    class="hidden min-[320px]:flex text-black text-sm font-medium">48-12
+                                                    -12 MP</span>
+                                            </div>
+
+                                        </li>
+                                        <li
+                                            class="flex items-center md:pl-7 gap-2 w-32  min-[320px]:w-38 pl-3  min-[340px]:w-41 md:w-49.5  h-16 rounded-md bg-[#F4F4F4] space-x-2">
+
+                                            <img src="./icon/Vector (1).svg" alt="" class="w-7 h-7 shrink-0">
+
+                                            <div class="flex flex-col leading-tight">
+                                                <p class="font-medium text-sm text-[#A7A7A7]">Front-camera </p>
+                                                <span class="hidden min-[320px]:flex text-black text-sm font-medium">12
+                                                    MP</span>
+                                            </div>
+
+                                        </li>
+                                        <li
+                                            class="flex items-center md:pl-7 gap-2 w-32  min-[320px]:w-38 pl-3  min-[340px]:w-41 md:w-49.5 h-16 rounded-md bg-[#F4F4F4] space-x-2">
+
+                                            <img src="./icon/2smartphone-rotate-2-svgrepo-com 2.svg" alt=""
+                                                class="w-7 h-7 shrink-0">
+
+                                            <div class="flex flex-col leading-tight">
+                                                <p class="font-medium text-sm text-[#A7A7A7]">Battery capacity </p>
+                                                <span
+                                                    class="hidden min-[320px]:flex text-black text-sm font-medium ">4323
+                                                    mAh</span>
+                                            </div>
+
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class=" mt-9">
+                            <p class="font-inter font-normal text-[18px] leading-7  text-[#6C6C6C] tracking-normal">
+                                Enhanced capabilities thanks toan enlarged display of 6.7 inchesand work without
+                                rechargingthroughout the day.
+                                Incredible photosas in weak, yesand <br>in bright lightusing the new systemwith two
+                                cameras
+                                <span><a href="">more...</a></span>
+                            </p>
+                        </div>
+                        <div class="w-full text-[16px] font- inter font-medium space-x-3 mt-11  ">
+                            <a href="Product Details Page.html"><button
+                                    class=" border w-full md:w-76 h-16 rounded-md">Add to Wishlist</button></a>
+                            <a href="Shopping Cart.html">
+                                <button class="bg-[#000000] text-white border w-full md:w-76 h-16  rounded-md mt-5 ">Add
+                                    to
+                                    Card</button>
+                            </a>
+                        </div>
+                        <div class="w-full mt-7">
+                            <ul class="flex md:gap-4 ">
+
+                                <li class="md:flex items-center pl-7 gap-2 w-49.5 h-16 rounded-md space-x-3 space-y-3">
+                                    <div
+                                        class="w-16 h-16  flex justify-center items-center rounded-[11px]  bg-[#F4F4F4] ">
+                                        <img src="./icon/Delivery Truck.svg" alt="" class="w-7 h-7 shrink-0">
+                                    </div>
+                                    <div class="flex flex-col leading-tight">
+                                        <p class="font-medium text-sm text-[#A7A7A7]">Screen size</p>
+                                        <span class="text-black text-sm font-medium">6.7"</span>
+                                    </div>
+
+                                </li>
+                                <li
+                                    class="md:flex items-center pl-7 gap-2 w-49.5 h-16 rounded-md space-x-3 space-y-3   ">
+                                    <div
+                                        class="w-16 h-16  flex justify-center items-center rounded-[11px]  bg-[#F4F4F4] ">
+                                        <img src="./icon/shop-2-svgrepo-com 2.svg" alt="" class="w-7 h-7 shrink-0">
+                                    </div>
+
+                                    <div class="flex flex-col leading-tight">
+                                        <p class="font-medium text-sm text-[#A7A7A7]">Screen size</p>
+                                        <span class="text-black text-sm font-medium">6.7"</span>
+                                    </div>
+
+                                </li>
+                                <li class="md:flex items-center pl-7  gap-2 w-49.5 h-16 rounded-md space-x-3 space-y-3">
+
+                                    <div
+                                        class="w-16 h-16  flex justify-center items-center rounded-[11px]  bg-[#F4F4F4] ">
+                                        <img src="./icon/verify.svg" alt="" class="w-7 h-7  ">
+                                    </div>
+                                    <div class="flex flex-col leading-tight">
+                                        <p class="font-medium text-sm text-[#A7A7A7]"> Guaranteed
+                                        </p>
+                                        <span class="text-black text-sm font-medium">1 year</span>
+                                    </div>
+
+                                </li>
+                            </ul>
+                        </div>
+
+
+
+                    </div>
+                </div>
+            </div>
+    </header>
+    <!-- main section -->
+    <main class="bg-[#FAFAFA]">
+        <!-- content -->
+        <div class="w-full flex justify-center items-center  px-40 py-22 ">
+            <div class="w-280  h-auto md:h-272  m-auto bg-white px-10 py-12 ">
+                <div>
+                    <h2 class="text-2xl font-medium font-inter ">Details</h2>
+                    <p class=" font-inter font-medium text-xs md:text-[15px]  leading-6 text-[#9D9D9D] my-8">Just as a
+                        book is
+                        judged by its cover, the first thing you notice when you pick up a modern
+                        smartphone is the
+                        display.
+                        Nothing surprising, because advanced technologies allow you to practically level the display
+                        frames and cutouts
+                        for the
+                        front camera and speaker, leaving no room for bold design solutions. And how good that in such
+                        realities Apple
+                        everything is fine with displays. Both critics and mass consumers always praise the quality of
+                        the picture
+                        provided by
+                        the products of the Californian brand. And last year's 6.7-inch Retina panels, which had
+                        ProMotion, caused real
+                        admiration for many.</p>
+                </div>
+                <div class="w-full h-112">
+                    <h5 class="font-inter font-medium text-xl">Screen</h5>
+                    <ul class=" space-y-6">
+                        <li class="flex justify-between border-b pb-2 border-[#CDCDCD]">
+                            <p>Screen diagonal </p>
+                            <span>6.7"</span>
+                        </li>
+                        <li class="flex justify-between border-b pb-2 border-[#CDCDCD]">
+                            <p>The screen resolution</p>
+                            <span>2796x1290</span>
+                        </li>
+                        <li class="flex justify-between border-b pb-2 border-[#CDCDCD]">
+                            <p>The screen refresh rate</p>
+                            <span>120 Hz</span>
+                        </li>
+                        <li class="flex justify-between border-b pb-2 border-[#CDCDCD]">
+                            <p>The pixel density</p>
+                            <span>460 ppi</span>
+                        </li>
+                        <li class="flex justify-between border-b pb-2 border-[#CDCDCD]">
+                            <p>Screen type</p>
+                            <span>OLED</span>
+                        </li>
+                        <li class="flex justify-between border-b pb-2 border-[#CDCDCD]">
+                            <p>Additionally</p>
+                            <span class="text-end">Dynamic Island  <br> Always-On display  <br> HDR display <br>True
+                                Tone <br>Wide color (P3)</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="my-10">
+                    <h3 class="text-xl font-medium font-inter ">CPU</h3>
+                    <ul class="text-[16px] font-inter font-normal">
+                        <li class="flex justify-between border-b border-[#CDCDCD] pb-2 mt-6">
+                            <p>CPU</p>
+                            <span>A16 Bionic</span>
+                        </li>
+                        <li class="flex justify-between pb-2 mt-6">
+                            <p>Number of cores</p>
+                            <span>0</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="flex ">
+                    <button class="w-54.25 h-12 border mx-auto text-sm font-normal font-inter rounded-lg">View More <i
+                            class="fa-solid fa-angle-down pl-2"></i></button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    <!-- section Reviews -->
+    <section>
+        <div class="w-full max-w-275 mx-auto px-4 md:px-6 lg:px-8 py-12 space-y-10">
+
+            <!-- ===== Reviews Summary ===== -->
+            <div>
+
+                <h2 class="text-2xl font-medium text-black">
+                    Reviews
+                </h2>
+
+                <div class="flex flex-col md:flex-row gap-6 lg:gap-10 mt-6">
+
+                    <!-- Left Card -->
+                    <div
+                        class="w-full md:w-46 bg-[#FAFAFA] flex flex-col items-center justify-center gap-3 rounded-3xl p-6">
+                        <h2 class="text-[40px] md:text-[50px] lg:text-[56px] font-medium font-inter">4.8</h2>
+
+                        <p class="text-sm font-medium opacity-30 text-center">
+                            of 125 reviews
+                        </p>
+                        <div class="text-[#FFB547] flex gap-1 text-sm">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+
+
+                    </div>
+
+                    <!-- Right -->
+                    <div class="flex-1 space-y-4">
+
+                        <!-- Item -->
+                        <div class="flex items-center gap-4">
+                            <span class="text-sm font-medium lg:text-[18px] w-28">Excellent</span>
+                            <div class="flex-1 h-1 bg-gray-300 rounded-full overflow-hidden">
+                                <div class="w-[99%] h-full bg-[#FFB547]"></div>
+                            </div>
+                            <span class="text-xs opacity-40 w-6 text-right">100</span>
+                        </div>
+
+                        <div class="flex items-center gap-4">
+                            <span class="text-sm font-medium lg:text-[18px] w-28">Good</span>
+                            <div class="flex-1 h-1 bg-gray-300 rounded-full">
+                                <div class="w-[70%] h-full bg-[#FFB547]"></div>
+                            </div>
+                            <span class="text-xs opacity-40 w-6 text-right">11</span>
+                        </div>
+
+                        <div class="flex items-center gap-4">
+                            <span class="text-sm font-medium lg:text-[18px] w-28">Average</span>
+                            <div class="flex-1 h-1 bg-gray-300 rounded-full">
+                                <div class="w-[25%] h-full bg-[#FFB547]"></div>
+                            </div>
+                            <span class="text-xs opacity-40 w-6 text-right">3</span>
+                        </div>
+
+                        <div class="flex items-center gap-4">
+                            <span class="text-sm font-medium lg:text-[18px] w-28">Below</span>
+                            <div class="flex-1 h-1 bg-gray-300 rounded-full">
+                                <div class="w-[50%] h-full bg-[#FFB547]"></div>
+                            </div>
+                            <span class="text-xs opacity-40 w-6 text-right">8</span>
+                        </div>
+
+                        <div class="flex items-center gap-4">
+                            <span class="text-sm font-medium lg:text-[18px] w-28">Poor</span>
+                            <div class="flex-1 h-1 bg-gray-300 rounded-full">
+                                <div class="w-[10%] h-full bg-[#FFB547]"></div>
+                            </div>
+                            <span class="text-xs opacity-40 w-6 text-right">1</span>
+                        </div>
+
+                    </div>
+                </div>
+
+                <input class="w-full h-16 border border-[#CECECE] rounded-lg text-sm pl-4 mt-8" type="text"
+                    placeholder="Leave Comment">
+            </div>
+
+            <!-- ===== Reviews List ===== -->
+            <div class="space-y-6">
+
+                <!-- Card -->
+                <div class="bg-[#FAFAFA] flex gap-3 p-4 rounded-xl">
+                    <img class="w-12 h-12 md:w-14 md:h-14 rounded-full shrink-0" src="./img/User Pic .png">
+
+                    <div class="flex-1">
+                        <h3 class="font-bold text-sm md:text-[17px]">Grace Carey</h3>
+                        <ul class="text-[#FFB547]">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </ul>
+
+                        <p class="text-[15px] font-medium text-[#7E7E7E] mt-2">
+                            I was a bit nervous to be buying a secondhand phone from Amazon, but I couldn’t be happier
+                            with my purchase!! I have a
+                            pre-paid data plan so I was worried that this phone wouldn’t connect with my data plan,
+                            since the new phones don’t have
+                            the physical Sim tray anymore, but couldn’t have been easier! I bought an Unlocked black
+                            iPhone 14 Pro Max in excellent
+                            condition and everything is PERFECT. It was super easy to set up and the phone works and
+                            looks great. It truly was in
+                            excellent condition. Highly recommend!!!🖤
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card -->
+                <div class="bg-[#FAFAFA] flex gap-3 p-4 rounded-xl">
+                    <img class="w-12 h-12 md:w-14 md:h-14 rounded-full shrink-0" src="./img/User Pic (4).png">
+
+                    <div class="flex-1">
+                        <h3 class="font-bold text-sm md:text-[17px]">Ronald Richards</h3>
+                        <ul class="text-[#FFB547]">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </ul>
+
+                        <p class="text-[15px] font-medium text-[#7E7E7E] mt-2">
+                            This phone has 1T storage and is durable. Plus all the new iPhones have a C port! Apple is
+                            phasing out the current ones!
+                            (All about the Benjamin’s) So if you want a phone that’s going to last grab an iPhone 14 pro
+                            max and get several cords
+                            and plugs.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card -->
+                <div class="bg-[#FAFAFA] flex gap-3 p-4 rounded-xl ">
+                    <img class="w-12 h-12 md:w-14 md:h-14 rounded-full shrink-0" src="./img/User Pic (5).png">
+
+
+                    <div class="flex-1">
+                        <h3 class="font-bold text-sm md:text-[17px]">Darcy King</h3>
+
+
+                        <ul class="text-[#FFB547]">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </ul>
+
+                        <p class="text-[15px] font-medium text-[#7E7E7E] mt-2">
+                            I might be the only one to say this but the camera is a little funky. Hoping it will change
+                            with a software update:
+                            otherwise, love this phone! Came in great condition
+                        </p>
+
+                        <div class=" flex gap-2 mt-3">
+                            <img class="w-16 h-16 md:w-auto md:h-auto " src="./img/Review=Image1 (1).png">
+                            <img class="w-16 h-16 md:w-auto  md:h-auto" src="./img/Review=Image2 (1).png">
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-[#FAFAFA] flex md:hidden gap-3 p-4 rounded-xl ">
+                    <img class="w-12 h-12 md:w-14 md:h-14 rounded-full shrink-0" src="./img/User Pic (3).png">
+
+                    <div class="flex-1">
+                        <h3 class="font-bold text-sm md:text-[17px]">John Malcolm</h3>
+                        <ul class="text-[#FFB547]">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+
+                        </ul>
+
+                        <p class="text-[15px] font-medium text-[#7E7E7E] mt-2">
+                            In Washington, it is already difficult to surprise with the opening of a new institution,
+                            but it is still possible.
+                            Especially if it is a True Cost project. Here you pay an entrance fee and get meals at cost
+                            price.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Button -->
+                <div class="flex justify-center">
+                    <button class="w-54 h-12 border border-[#545454] rounded-lg font-medium font-inter text-sm">
+                        View More <i class="fa-solid fa-angle-down pl-2"></i>
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <!-- Discount Products -->
+    <section class="w-full py-10">
+
+        <!-- TITLE -->
+        <div class="w-[90%] lg:w-[78%] mx-auto mt-14">
+            <a class="font-medium text-[18px] text-black hover:text-[#8B8B8B]" href="#">
+                Discounts up to -50%
+            </a>
+        </div>
+
+        <!-- GRID -->
+        <div class="w-[90%] lg:w-[78%] mx-auto mt-6
+                      grid grid-cols-2 lg:grid-cols-4 gap-6">
+
+            <!-- CARD 1 -->
+            <div class="bg-[#F6F6F6] rounded-lg p-4 flex flex-col items-center">
+
+                <div class="w-full flex justify-end">
+                    <i class="fa-regular fa-heart text-[#909090C4] text-[22px]"></i>
+                </div>
+
+                <img class="w-30 h-30 object-contain" src="./images/Iphone 14 pro 1 (4).png">
+
+                <p class="font-medium text-[16px] text-center mt-3">
+                    Apple iPhone 14 Pro 512GB Gold (MQ233)
+                </p>
+
+                <p class="font-semibold text-2xl mt-2">$1437</p>
+
+                <button class="mt-4 px-8 md:px-10 py-3 text-white text-xs bg-black rounded-lg">
+                    Buy Now
+                </button>
+
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="bg-[#F6F6F6] rounded-lg p-4 flex flex-col items-center">
+
+                <div class="w-full flex justify-end">
+                    <i class="fa-regular fa-heart text-[#909090C4] text-[22px]"></i>
+                </div>
+
+                <img class="w-30 h-30 object-contain" src="./images/Iphone 14 pro 1 (3).png">
+
+                <p class="font-medium text-[16px] text-center mt-3">
+                    AirPods Max Silver Starlight Aluminium
+                </p>
+
+                <p class="font-semibold text-2xl mt-2 min-[1024px]:mt-8 min-[1440px]:mt-2">$549</p>
+
+                <button
+                    class="mt-4 min-[425px]:mt-10  sm:mt-10 lg:mt-4 px-8 md:px-10 py-3 text-white text-xs bg-black rounded-lg">
+                    Buy Now
+                </button>
+
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="bg-[#F6F6F6] rounded-lg p-4 flex flex-col items-center">
+
+                <div class="w-full flex justify-end">
+                    <i class="fa-regular fa-heart text-[#909090C4] text-[22px]"></i>
+                </div>
+
+                <img class="w-30 h-30 object-contain" src="./images/Iphone 14 pro 1 (2).png">
+
+                <p class="font-medium text-[16px] text-center mt-3">
+                    Apple Watch Series 9 GPS 41mm Starlight Aluminium
+                </p>
+
+                <p class="font-semibold text-2xl mt-2">$399</p>
+
+                <button class="mt-4 px-8 md:px-10 py-3 text-white text-xs bg-black rounded-lg">
+                    Buy Now
+                </button>
+
+            </div>
+
+            <!-- CARD 4 -->
+            <div class="bg-[#F6F6F6] rounded-lg p-4 flex flex-col items-center">
+
+                <!-- HEART -->
+                <div class="w-full flex justify-end">
+                    <i class="fa-regular fa-heart text-[#909090C4] text-[22px]"></i>
+                </div>
+
+                <!-- IMAGE -->
+                <img class="w-30 h-30 object-contain" src="./images/Iphone 14 po 1.png">
+
+                <!-- TITLE -->
+                <p class="font-medium text-[16px] text-center mt-3">
+                    Apple iPhone 14 Pro 1TB Gold (MQ2V3)
+                </p>
+
+                <!-- PRICE -->
+                <p class="font-semibold text-2xl mt-2 min-[1024px]:mt-8 min-[1440px]:mt-2">
+                    $1499
+                </p>
+
+                <!-- BUTTON -->
+                <button class="mt-10 px-8 md:px-10 lg:mt-4 py-3 text-white text-xs bg-black rounded-lg">
+                    Buy Now
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- footer section -->
+    <footer class="w-full h-full  md:h-126 pb-26 bg-black text-white">
+
+        <div class="max-w-6xl  md:h-64 pt-26 mx-40 flex flex-col gap-10">
+
+            <!-- TOP SECTION -->
+            <div class="flex flex-col md:flex-row gap-10">
+
+                <!-- LOGO -->
+                <div class="md:w-1/3 space-y-4 text-center md:text-left">
+                    <img src="./images/Logo.png" class="mx-auto md:mx-0" alt="">
+
+                    <p class="text-sm text-[#CFCFCF]">
+                        We are a residential interior design firm located in Portland.
+                        Our boutique-studio offers more
+                    </p>
+                </div>
+
+                <!-- SERVICES -->
+                <div class="md:w-1/3 text-center md:text-left">
+                    <h3 class="text-white font-semibold mb-3">Services</h3>
+
+                    <ul class="text-sm text-[#CFCFCF] space-y-2">
+                        <li>Bonus program</li>
+                        <li>Gift cards</li>
+                        <li>Credit and payment</li>
+                        <li>Service contracts</li>
+                        <li>Non-cash account</li>
+                        <li>Payment</li>
+                    </ul>
+                </div>
+
+                <!-- SUPPORT -->
+                <div class="md:w-1/3 text-center md:text-left">
+                    <h3 class="text-white font-semibold mb-3">
+                        Assistance to the buyer
+                    </h3>
+
+                    <ul class="text-sm text-[#CFCFCF] space-y-2">
+                        <li>Find an order</li>
+                        <li>Terms of delivery</li>
+                        <li>Exchange and return of goods</li>
+                        <li>Guarantee</li>
+                        <li>Frequently asked questions</li>
+                        <li>Terms of use of the site</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- SOCIAL -->
+            <div class="flex justify-center md:justify-start gap-6 text-white text-lg">
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-tiktok"></i>
+                <i class="fa-brands fa-instagram"></i>
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+<script>
+    const btn = document.getElementById("Stor");
+    const menu = document.getElementById("E-stor");
+
+    btn.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+    });
+</script>
+
+</html>

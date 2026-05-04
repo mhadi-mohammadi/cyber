@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./src/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="w-full h-20 sticky top-0 z-50 bg-white shadow-sm flex justify-center">
+        <div class="w-[84%] lg:w-[85%] flex justify-between items-center">
+
+            <img class="w-16 h-5" src="./images/Logo Vector.png" alt="">
+
+            <div class="hidden lg:flex relative">
+                <input class="w-93 h-14 bg-[#F5F5F5] rounded-lg pl-10 pr-4 outline-none" type="search"
+                    placeholder="Search">
+                <i class="fa-solid fa-magnifying-glass absolute left-3 top-5 text-[#989898]"></i>
+            </div>
+
+            <ul class="hidden lg:flex gap-7 text-[#989898] font-medium">
+                <a class="text-black" href="index.html">Home</a>
+                <a href="Products Page.html">About</a>
+                <a href="Product Details Page.html">Contact</a>
+                <a href="Shopping Cart.html">Blog</a>
+            </ul>
+
+            <div class="hidden lg:flex gap-4 text-xl">
+                <i class="fa-regular fa-heart"></i>
+                <a  href="step 3.html">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </a>
+                <i class="fa-regular fa-user"></i>
+            </div>
+
+            <span id="Stor" class="lg:hidden text-2xl cursor-pointer">
+                <i class="fa-solid fa-bars"></i>
+            </span>
+
+        </div>
+
+        <div id="E-stor" class="hidden absolute top-full left-0 w-full bg-white p-4 lg:hidden shadow-md">
+            <input class="w-full h-12 bg-[#F5F5F5] rounded-lg px-4 mb-4" type="search" placeholder="Search">
+
+            <ul class="flex flex-col gap-3 text-[#989898]">
+                <a class="text-black" href="">Home</a>
+                <a href="">About</a>
+                <a href="">Contact</a>
+                <a href="">Blog</a>
+            </ul>
+        </div>
+    </nav>
+    <header>
+        <div class="max-w-5xl mx-auto px-6 py-12">
+            <div class="flex justify-between  mb-18">
+                <div class="flex items-center gap-2">
+                    <img class="w-6 h-6" src="./icon/Location.svg" alt="">
+                    <div>
+                        <h2 class="text-sm font-medium font-inter">Step 1</h2>
+                        <p class="text-[19px] font-medium font-inter">Address</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2">
+                    <img class="w-6 h-6" src="./icon/Shipping.svg" alt="">
+                    <div>
+                        <h2 class="text-sm font-medium font-inter text-[#B2B2B2]"> Step 2</h2>
+                        <p class="text-[19px] font-medium font-inter text-[#B2B2B2]">Shipping</p>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center gap-2">
+                    <img class="w-6 h-6" src="./icon/Payment.svg" alt="">
+                    <div>
+                        <h2 class="text-sm font-medium font-inter text-[#B2B2B2]">Step 3</h2>
+                        <p class="text-[19px] font-medium font-inter text-[#B2B2B2]">Payment</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="w-full flex flex-col lg:flex-row gap-8">
+
+                <!-- Summary -->
+                <div class="w-full lg:w-lg pt-8  px-5 border border-[#EBEBEB] rounded-lg hidden md:inline">
+                    <h3 class="text-xl font-medium font-inter ml-4">Summary</h3>
+
+                    <div class="flex flex-col items-center mt-6 space-y-4">
+
+                        <div class="flex xl:h-18 items-center gap-6 w-full bg-[#F6F6F6] rounded-[13px] p-3">
+                            <img class="w-10 h-10" src="./images/Image.png" alt="">
+                            <div class="flex justify-between w-full">
+                                <h2 class="text-[16px] font-medium font-inter">
+                                    Apple iPhone 14 Pro Max 128Gb
+                                </h2>
+                                <p class="text-[16px] font-bold">$1399</p>
+                            </div>
+                        </div>
+
+                        <div class="flex h-18 items-center gap-6 w-full bg-[#F6F6F6] rounded-[13px] p-3">
+                            <img class="w-10 h-10" src="./images/Iphone 14 pro 1 (3).png" alt="">
+                            <div class="flex justify-between w-full">
+                                <h2 class="text-[16px] font-medium font-inter">
+                                    AirPods Max Silver
+                                </h2>
+                                <p class="text-[16px] font-bold ">$549</p>
+                            </div>
+                        </div>
+
+                        <div class="flex h-18 items-center gap-6 w-full bg-[#F6F6F6] rounded-[13px] p-3">
+                            <img class="w-10 h-10" src="./images/Iphone 14 pro 1 (2).png" alt="">
+                            <div class="flex justify-between w-full">
+                                <h2 class="text-[16px] font-medium font-inter">
+                                    Apple Watch Series 9 GPS 41mm
+                                </h2>
+                                <p class="text-[16px] font-bold">$399</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="mt-6 space-y-2.5 ml-4">
+                        <h3 class="text-sm font-medium">Address</h3>
+                        <p class="text-[16px] font-normal">
+                            1131 Dusty Townline, Jacksonville, TX 40322
+                        </p>
+
+                        <ul class="text-sm space-y-2.5 mt-6">
+                            <li class="text-[#545454]">Shipment method</li>
+                            <li>Free</li>
+                        </ul>
+
+                        <ul class="text-[16px] font-medium mt-7 space-y-3 xl:space-y-5 pr-0 lg:pr-12 xl:mt-10">
+                            <li class="flex justify-between">Subtotal <span>$2347</span></li>
+                            <li class="flex justify-between text-[#545454]">Estimated Tax <span>$50</span></li>
+                            <li class="flex justify-between text-[#545454]">Shipping & Handling <span>$29</span></li>
+                            <li class="flex justify-between font-bold">Total <span>$2426</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Payment -->
+                <div class="w-full lg:w-lg py-8 xl:ml-16">
+                    <h3 class="font-bold text-xl">Payment</h3>
+
+                    <ul class="flex gap-6 text-sm font-medium mt-6 flex-wrap">
+                        <li><a class="border-b pb-2" href="">Credit Card</a></li>
+                        <li><a class="text-[#717171]" href="">PayPal</a></li>
+                        <li><a class="text-[#717171]" href="">PayPal Credit</a></li>
+                    </ul>
+
+                    <div class="mt-10">
+                        <img src="./img/image 65.png" alt="">
+                    </div>
+
+                    <div class="space-y-4 mt-10">
+                        <input class="w-full h-12 px-5 border border-[#979797] text-[#979797] rounded-md" type="text"
+                            placeholder="Cardholder Name">
+                        <input class="w-full h-12 px-5 border border-[#979797] text-[#979797] rounded-md" type="number"
+                            placeholder="Card Number">
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row  gap-3 mt-4  ">
+                        <input class="md:flex-1 h-12 px-5 border border-[#979797] text-[#979797] rounded-md"
+                            type="date">
+                        <input class="md:flex-1 h-12 px-5 border border-[#979797] text-[#979797] rounded-md" type="text"
+                            placeholder="CVV">
+                    </div>
+
+                    <div class="flex items-center mt-10 gap-2">
+                        <input type="checkbox" class="accent-black" checked>
+                        <p class="text-[15px] font-medium">Same as billing address</p>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row justify-end mt-16 gap-4">
+                        <a href="Step 2 .html">
+                            <button class="w-full sm:w-52 h-14 bg-white border rounded-md">
+                                Back
+                            </button>
+                        </a>
+                        <button class="w-full sm:w-52 h-14 bg-black text-white rounded-md">
+                            Pay
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+
+
+        </div>
+
+
+    </header>
+    <footer class="w-full h-full  md:h-126 pb-26 bg-black text-white">
+
+        <div class="max-w-6xl  md:h-64 pt-26 mx-40 flex flex-col gap-10">
+
+            <!-- TOP SECTION -->
+            <div class="flex flex-col md:flex-row gap-10">
+
+                <!-- LOGO -->
+                <div class="md:w-1/3 space-y-4 text-center md:text-left">
+                    <img src="./images/Logo.png" class="mx-auto md:mx-0" alt="">
+
+                    <p class="text-sm text-[#CFCFCF]">
+                        We are a residential interior design firm located in Portland.
+                        Our boutique-studio offers more
+                    </p>
+                </div>
+
+                <!-- SERVICES -->
+                <div class="md:w-1/3 text-center md:text-left">
+                    <h3 class="text-white font-semibold mb-3">Services</h3>
+
+                    <ul class="text-sm text-[#CFCFCF] space-y-2">
+                        <li>Bonus program</li>
+                        <li>Gift cards</li>
+                        <li>Credit and payment</li>
+                        <li>Service contracts</li>
+                        <li>Non-cash account</li>
+                        <li>Payment</li>
+                    </ul>
+                </div>
+
+                <!-- SUPPORT -->
+                <div class="md:w-1/3 text-center md:text-left">
+                    <h3 class="text-white font-semibold mb-3">
+                        Assistance to the buyer
+                    </h3>
+
+                    <ul class="text-sm text-[#CFCFCF] space-y-2">
+                        <li>Find an order</li>
+                        <li>Terms of delivery</li>
+                        <li>Exchange and return of goods</li>
+                        <li>Guarantee</li>
+                        <li>Frequently asked questions</li>
+                        <li>Terms of use of the site</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- SOCIAL -->
+            <div class="flex justify-center md:justify-start gap-6 text-white text-lg">
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-tiktok"></i>
+                <i class="fa-brands fa-instagram"></i>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+</body>
+<script>
+    const btn = document.getElementById("Stor");
+    const menu = document.getElementById("E-stor");
+
+    btn.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+    });
+</script>
+
+</html>
